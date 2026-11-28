@@ -36,4 +36,4 @@ https://serenehillshotel.rf.gd/
 - Provide contact information to potential customers.
 
 ## Developer
-Developed as part of the BIT 2103 Internet Technologies and Advanced Website Development practical examination.
+Developed by: Aluka Hellen Christine
